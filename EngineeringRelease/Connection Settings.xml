@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ConnectionSettings>
+
+<!--
+<Connection Database="SYSPRO .NET" Company="1">SERVER=OGSQLDEV\SQL2016;DATABASE=TheOUTDOORSCompany1;UID=sa;PWD=#OGdba07;<Type>SQL</Type></Connection>
+<Connection Database="SYSPRO .NET" Company="0">SERVER=OGSQLDEV\SQL2016;DATABASE=TheOUTDOORSCompany0;UID=sa;PWD=#OGdba07;<Type>SQL</Type></Connection>
+
+<Connection Database="SYSPRO .NET" Company="E">SERVER=ogsqldev\sql2016;DATABASE=SysproEAutoCompE;UID=sa;PWD=#OGdba07;<Type>SQL</Type></Connection>
+<Connection Database="SYSPRO .NET" Company="E">SERVER=172.22.1.11;DATABASE=SysproCompanyE;UID=sa;PWD=erp2016#;<Type>SQL</Type></Connection>
+
+<Connection Database="SYSPRO .NET" Company="T">SERVER=OGSQLDEV\SQL2016;DATABASE=SysproEAutoCompE;UID=sa;PWD=#OGdba07;<Type>SQL</Type></Connection>
+
+<Connection Database="SYSPRO .NET" Company="T">SERVER=172.22.1.11;DATABASE=SysproCompanyT;UID=sa;PWD=erp2016#;<Type>SQL</Type></Connection>
+<Connection Database="SYSPRO .NET" Company="T">SERVER=OGSQLDEV\SQL2016;DATABASE=SysproEAutoCompE;UID=sa;PWD=#OGdba07;<Type>SQL</Type></Connection>
+
+-->
+<Connection Database="SYSPRO .NET" Company="E">SERVER=EncErp5;DATABASE=SysproCompanyT;UID=sa;PWD=erp2016#;<Type>SQL</Type></Connection>
+
+
+<DefaultWarehouse Company="E">EA</DefaultWarehouse>
+<DefaultWarehouse Company="T">EA</DefaultWarehouse>
+<DefaultWarehouse Company="0">EA</DefaultWarehouse>
+
+</ConnectionSettings>
